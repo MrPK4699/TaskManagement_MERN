@@ -23,6 +23,10 @@ const Signup = () => {
   };
   const submit = async (e) => {
     e.preventDefault();
+    if (!Inputs.email.trim() || !Inputs.username.trim() || !Inputs.password) {
+      alert('Please fill in email, username and password.');
+      return;
+    }
       try {
         // const response = await axios.post(`https://taskmanagementbackend-production-9dd5.up.railway.app/api/auth/register`, Inputs);
         const response = await axios.post(`${URI}api/auth/register`, Inputs);
@@ -37,7 +41,7 @@ const Signup = () => {
         history("/signin");
       } catch (error) {
         // console.error('Error:', error.response.data.error);
-        alert(`An error occurred. Please try again.`);
+        alert(error.response?.data?.error || 'Cannot reach the server. Is the backend running?');
         // alert(`${error.response.data.error}`);
       }
   };
