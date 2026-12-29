@@ -164,7 +164,7 @@ import axios from "axios";
 import { toast } from "react-toastify";
 import { GrDocumentUpdate } from "react-icons/gr";
 import './Profile.css'
-const URI= process.env.REACT_APP_API_URL;
+const URI= import.meta.env.REACT_APP_API_URL;
 
 
 const Profile = () => {

@@ -7,7 +7,7 @@
 // import { useDispatch } from "react-redux";
 // import { authActions } from "../../store";
 
-// const URI= process.env.REACT_APP_API_URL;
+// const URI= import.meta.env.REACT_APP_API_URL;
 
 // const SignIn = () => {
 //   const dispatch = useDispatch();
@@ -98,7 +98,7 @@ import { useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 import { authActions } from "../../store";
 
-const URI = process.env.REACT_APP_API_URL;
+const URI = import.meta.env.REACT_APP_API_URL;
 
 const SignIn = () => {
   const dispatch = useDispatch();

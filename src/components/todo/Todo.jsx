@@ -8,7 +8,7 @@ import "react-toastify/dist/ReactToastify.css";
 import Update from "./Update";
 import axios from "axios";
 
-const URI= process.env.REACT_APP_API_URL;
+const URI= import.meta.env.REACT_APP_API_URL;
 
 
 

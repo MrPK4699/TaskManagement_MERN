@@ -4,7 +4,7 @@ import { AiFillDelete } from "react-icons/ai";
 import { GrDocumentUpdate } from "react-icons/gr";
 import { toast } from "react-toastify";
 import axios from "axios";
-const URI= process.env.REACT_APP_API_URL;
+const URI= import.meta.env.REACT_APP_API_URL;
 
 
 const TodoCards = ({ title, description, id , isCompleted , showUpdatePanel, updateId, toBeUpdate, fnc4fetch}) => {

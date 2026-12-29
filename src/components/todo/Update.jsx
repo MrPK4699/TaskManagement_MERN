@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import { toast } from "react-toastify";
 
-const URI= process.env.REACT_APP_API_URL;
+const URI= import.meta.env.REACT_APP_API_URL;
 
 
 const Update = ({ showUpdatePanel, update ,fnc4fetch}) => {
