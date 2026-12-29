@@ -40,7 +40,7 @@ exports.updateTask = async (req, res) => {
     const updatedTask = await Task.findByIdAndUpdate(
       taskId,
       { title,description,completed },
-      { new: true }
+      { returnDocument: "after" }
     );
     if (!updatedTask) {
       return res.status(404).json({ error: "Task not found" });

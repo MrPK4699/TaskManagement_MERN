@@ -8,7 +8,7 @@ const { Mongo_url } = require("./config/config");
 const app = express();
 
 mongoose
-  .connect(Mongo_url, { useNewUrlParser: true, useUnifiedTopology: true })
+  .connect(Mongo_url)
   .then(() => {
     console.log("Connected to MongoDB");
   })
